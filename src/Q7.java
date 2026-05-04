@@ -1,3 +1,4 @@
+import javax.swing.*;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 public class Q7 {
@@ -6,7 +7,11 @@ public class Q7 {
 
         SimpleDateFormat sdf;
         sdf=new SimpleDateFormat("hh:mm:ss a");
-        System.out.println(sdf.format(current));
+
+        JFrame myWindow =new JFrame();
+        myWindow.setSize(800,1000);
+        myWindow.setTitle(sdf.format(current));
+        myWindow.setVisible(true);
 
     }
 }

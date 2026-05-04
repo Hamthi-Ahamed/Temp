@@ -9,7 +9,6 @@ public class Q8 {
         input = scanner.nextLine();
 
         int index=input.indexOf("!");
-
         String str1=input.substring(0,index);
         String str2=input.substring(index+1);
 
